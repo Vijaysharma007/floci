@@ -5,6 +5,7 @@ This project automates the deployment of a high-availability network architectur
 
 Architecture Overview
 
+```
                          +-----------------------------------+
                          |       Local Host Machine          |
                          |     (Browser: localhost:30000)    |
@@ -36,6 +37,9 @@ Architecture Overview
 |   |   +-------------------------------------------------------------------+   |   |
 |   +---------------------------------------------------------------------------+   |
 +-----------------------------------------------------------------------------------+
+```
+
+---
 
 Repository Structure
 
