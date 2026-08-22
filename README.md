@@ -114,9 +114,6 @@ Once `terraform apply` finishes, the EC2 instance automatically installs all sys
      "message": "Deployment Successful via Automated Terraform Pipeline!",
      "status": "healthy"
    }
-   ```
-
----
 
 Cleanup
 
@@ -124,7 +121,7 @@ To destroy all local AWS infrastructure and containers created by Terraform:
 
 terraform destroy -auto-approve
 
-## 👤 Author
+Author
 
 **Vijay Sharma**
 * **GitHub:** [@Vijaysharma007](https://github.com/Vijaysharma007)
