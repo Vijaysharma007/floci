@@ -1,0 +1,12 @@
+# Terraform ignore files
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# OS & IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
